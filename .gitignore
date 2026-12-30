@@ -1,0 +1,36 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfplan
+*.tfvars
+*.tfvars.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Segredos e credenciais
+.env
+*.pem
+*.key
+*.p12
+.aws/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
